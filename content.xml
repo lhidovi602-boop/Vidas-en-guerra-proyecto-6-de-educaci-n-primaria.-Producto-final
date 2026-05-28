@@ -1,0 +1,688 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202605281303202ZS4DH</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260528130320RPHX0Y</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Vidas en guerra: comprendiendo la Guerra Civil Española desde la mirada de las personas</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Lorena Hidalgo Oviedo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1779958006969</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-1779958144479-ij3deom8x</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. PRESENTACIÓN DEL PROYECTO</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. PRESENTACIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779958144479-ij3deom8x</odePageId>
+      <odeBlockId>block-1779958150460-kdyxbnvns</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>arts</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779958144479-ij3deom8x</odePageId>
+          <odeBlockId>block-1779958150460-kdyxbnvns</odeBlockId>
+          <odeIdeviceId>idevice-1779958150455-hilunapnb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este proyecto está dirigido al alumnado de 6º de Educación Primaria y tiene como objetivo conocer la Guerra Civil Española desde una perspectiva cercana, centrándonos en la vida cotidiana de las personas, especialmente de los niños y niñas.</p>
+<p>A lo largo del proyecto investigaremos qué ocurrió durante este periodo histórico y cómo afectó a la vida diaria de las familias, la escuela, la alimentación y la infancia.</p>
+<p>El alumnado trabajará de forma individual y cooperativa utilizando herramientas digitales para investigar, crear contenidos y elaborar un producto final creativo.</p>
+<p>Materias implicadas<br />Conocimiento del Medio Natural, Social y Cultural<br />Lengua Castellana y Literatura<br />Educación Artística<br />Temporalización<br />10 sesiones.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779958150455-hilunapnb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este proyecto está dirigido al alumnado de 6º de Educación Primaria y tiene como objetivo conocer la Guerra Civil Española desde una perspectiva cercana, centrándonos en la vida cotidiana de las personas, especialmente de los niños y niñas.</p>\n<p>A lo largo del proyecto investigaremos qué ocurrió durante este periodo histórico y cómo afectó a la vida diaria de las familias, la escuela, la alimentación y la infancia.</p>\n<p>El alumnado trabajará de forma individual y cooperativa utilizando herramientas digitales para investigar, crear contenidos y elaborar un producto final creativo.</p>\n<p>Materias implicadas<br />Conocimiento del Medio Natural, Social y Cultural<br />Lengua Castellana y Literatura<br />Educación Artística<br />Temporalización<br />10 sesiones.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779958205774-0dv000pdq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. ¿QUÉ VAMOS A HACER?</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. ¿QUÉ VAMOS A HACER?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779958205774-0dv000pdq</odePageId>
+      <odeBlockId>block-1779958208489-huvi2rqi6</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>history</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779958205774-0dv000pdq</odePageId>
+          <odeBlockId>block-1779958208489-huvi2rqi6</odeBlockId>
+          <odeIdeviceId>idevice-1779958208486-n31zi2vaj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El producto final del proyecto consistirá en la creación de una historia digital sobre un niño o niña que vivió durante la Guerra Civil Española.</p>
+<p>Cada grupo elaborará una presentación digital utilizando herramientas como Canva o Genially, incluyendo:</p>
+<p>Información sobre la vida cotidiana<br />Imágenes y texto explicativo<br />Situaciones relacionadas con la guerra<br />Reflexiones personales<br />El objetivo es comprender cómo afectó la guerra a las personas y desarrollar empatía hacia quienes vivieron esa etapa histórica.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779958208486-n31zi2vaj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El producto final del proyecto consistirá en la creación de una historia digital sobre un niño o niña que vivió durante la Guerra Civil Española.</p>\n<p>Cada grupo elaborará una presentación digital utilizando herramientas como Canva o Genially, incluyendo:</p>\n<p>Información sobre la vida cotidiana<br />Imágenes y texto explicativo<br />Situaciones relacionadas con la guerra<br />Reflexiones personales<br />El objetivo es comprender cómo afectó la guerra a las personas y desarrollar empatía hacia quienes vivieron esa etapa histórica.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779958249300-6x9dq94xy</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. PROTECCIÓN DE DATOS Y USO RESPONSABLE</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. PROTECCIÓN DE DATOS Y USO RESPONSABLE</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779958249300-6x9dq94xy</odePageId>
+      <odeBlockId>block-1779958252186-o7xbfgn2q</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>geography</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779958249300-6x9dq94xy</odePageId>
+          <odeBlockId>block-1779958252186-o7xbfgn2q</odeBlockId>
+          <odeIdeviceId>idevice-1779958252182-9u9ncvd2u</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Uso seguro de las herramientas digitales<br />Durante el proyecto utilizaremos recursos digitales y herramientas online, por lo que es importante seguir algunas normas:</p>
+<p>No compartir datos personales.<br />Utilizar imágenes y recursos con fines educativos.<br />Mantener una actitud respetuosa en internet.<br />No publicar contenido sin permiso del docente.<br />Respetar los derechos de autor y citar las fuentes utilizadas.<br />El uso responsable de las tecnologías nos ayuda a aprender de forma segura y respetuosa.<img src="{{context_path}}/content/resources/Infografía Educativa Proyecto Creativo Verde y Beige.png" width="619" height="1548" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779958252182-9u9ncvd2u","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Uso seguro de las herramientas digitales<br />Durante el proyecto utilizaremos recursos digitales y herramientas online, por lo que es importante seguir algunas normas:</p>\n<p>No compartir datos personales.<br />Utilizar imágenes y recursos con fines educativos.<br />Mantener una actitud respetuosa en internet.<br />No publicar contenido sin permiso del docente.<br />Respetar los derechos de autor y citar las fuentes utilizadas.<br />El uso responsable de las tecnologías nos ayuda a aprender de forma segura y respetuosa.<img src=\"{{context_path}}/content/resources/Infografía Educativa Proyecto Creativo Verde y Beige.png\" width=\"619\" height=\"1548\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779958615739-lbvtavw70</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. RECURSOS PARA APRENDER</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. RECURSOS PARA APRENDER</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779958615739-lbvtavw70</odePageId>
+      <odeBlockId>block-1779959062264-q2z2x648v</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779958615739-lbvtavw70</odePageId>
+          <odeBlockId>block-1779959062264-q2z2x648v</odeBlockId>
+          <odeIdeviceId>idevice-1779959062169-andb2tn5g</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Recursos del proyecto<br />En este espacio encontrarás vídeos, imágenes, líneas del tiempo y recursos digitales para investigar sobre la Guerra Civil Española.</p>
+<p>Estos materiales te ayudarán a comprender mejor el contexto histórico y realizar las actividades del proyecto.</p>
+<p><a href="https://padlet.com/lhidovi602/guerra-civil-espanola-recursos-del-alumnado-4np3h7aesgap1vcp" title="">https://padlet.com/lhidovi602/guerra-civil-espanola-recursos-del-alumnado-4np3h7aesgap1vcp</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779959062169-andb2tn5g","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Recursos del proyecto<br />En este espacio encontrarás vídeos, imágenes, líneas del tiempo y recursos digitales para investigar sobre la Guerra Civil Española.</p>\n<p>Estos materiales te ayudarán a comprender mejor el contexto histórico y realizar las actividades del proyecto.</p>\n<p><a href=\"https://padlet.com/lhidovi602/guerra-civil-espanola-recursos-del-alumnado-4np3h7aesgap1vcp\" title=\"\">https://padlet.com/lhidovi602/guerra-civil-espanola-recursos-del-alumnado-4np3h7aesgap1vcp</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779959179459-y7qp74i5c</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. HERRAMIENTAS DIGITALES</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. HERRAMIENTAS DIGITALES</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779959179459-y7qp74i5c</odePageId>
+      <odeBlockId>block-1779959705763-j07d5xxom</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>video</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779959179459-y7qp74i5c</odePageId>
+          <odeBlockId>block-1779959705763-j07d5xxom</odeBlockId>
+          <odeIdeviceId>idevice-1779959705394-blm6pvjru</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Durante el proyecto utilizaremos diferentes herramientas digitales para investigar, crear contenidos y presentar los trabajos.</p>
+<p><a href="https://www.symbaloo.com/shared/AAAAA9R4meUAA41_W3OlHQ==" title="">https://www.symbaloo.com/shared/AAAAA9R4meUAA41_W3OlHQ==</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779959705394-blm6pvjru","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Durante el proyecto utilizaremos diferentes herramientas digitales para investigar, crear contenidos y presentar los trabajos.</p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAAA9R4meUAA41_W3OlHQ==\" title=\"\">https://www.symbaloo.com/shared/AAAAA9R4meUAA41_W3OlHQ==</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779959876582-l0b24eunu</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. LÍNEA TEMPORAL DEL PROYECTO</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. LÍNEA TEMPORAL DEL PROYECTO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779959876582-l0b24eunu</odePageId>
+      <odeBlockId>block-1779959880643-zgyhiwfek</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>stop</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779959876582-l0b24eunu</odePageId>
+          <odeBlockId>block-1779959880643-zgyhiwfek</odeBlockId>
+          <odeIdeviceId>idevice-1779959880638-zn8vs4jh5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Organización del proyecto<br />A continuación puedes consultar la línea temporal del proyecto, donde aparecen las actividades, los agrupamientos, las herramientas y las sesiones previstas.</p>
+<p><img src="{{context_path}}/content/resources/Infografia Línea del Tiempo Historia Timeline Doodle Multicolor.jpg" width="619" height="1548" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779959880638-zn8vs4jh5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Organización del proyecto<br />A continuación puedes consultar la línea temporal del proyecto, donde aparecen las actividades, los agrupamientos, las herramientas y las sesiones previstas.</p>\n<p><img src=\"{{context_path}}/content/resources/Infografia Línea del Tiempo Historia Timeline Doodle Multicolor.jpg\" width=\"619\" height=\"1548\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779960022486-jp1hq1m5v</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7. ACTIVIDADES DEL PROYECTO</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. ACTIVIDADES DEL PROYECTO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779960022486-jp1hq1m5v</odePageId>
+      <odeBlockId>block-1779960037096-hkaync37n</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>perform</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779960022486-jp1hq1m5v</odePageId>
+          <odeBlockId>block-1779960037096-hkaync37n</odeBlockId>
+          <odeIdeviceId>idevice-1779960037092-yxa6jh98o</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Actividades<br />Durante el proyecto realizaremos las siguientes tareas:</p>
+<p>Lluvia de ideas sobre la Guerra Civil Española.<br />Visualización de vídeos explicativos.<br />Investigación sobre la vida cotidiana durante la guerra.<br />Análisis de imágenes históricas.<br />Creación de un personaje ficticio.<br />Elaboración del producto final digital.<br />Exposición oral del trabajo.<br />Reflexión final sobre lo aprendido.<br />Estas actividades permitirán desarrollar la comprensión histórica, la creatividad y la competencia digital.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779960037092-yxa6jh98o","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Actividades<br />Durante el proyecto realizaremos las siguientes tareas:</p>\n<p>Lluvia de ideas sobre la Guerra Civil Española.<br />Visualización de vídeos explicativos.<br />Investigación sobre la vida cotidiana durante la guerra.<br />Análisis de imágenes históricas.<br />Creación de un personaje ficticio.<br />Elaboración del producto final digital.<br />Exposición oral del trabajo.<br />Reflexión final sobre lo aprendido.<br />Estas actividades permitirán desarrollar la comprensión histórica, la creatividad y la competencia digital.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779960147957-5er3adwo2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>8. EVALUACIÓN</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. EVALUACIÓN</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779960147957-5er3adwo2</odePageId>
+      <odeBlockId>block-1779960182729-dq308np67</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>draw</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779960147957-5er3adwo2</odePageId>
+          <odeBlockId>block-1779960182729-dq308np67</odeBlockId>
+          <odeIdeviceId>idevice-1779960182719-aiywjga5c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿Cómo vamos a ser evaluados?<br />La evaluación del proyecto se realizará mediante diferentes instrumentos:</p>
+<p>Rúbrica<br />Permitirá valorar:</p>
+<p>Comprensión del contenido histórico<br />Creatividad<br />Organización del trabajo<br />Uso de herramientas digitales<br />Diana de autoevaluación<br />Ayudará al alumnado a reflexionar sobre:</p>
+<p>Participación<br />Trabajo en grupo<br />Esfuerzo<br />Comprensión del tema<br />Uso de herramientas digitales<br />Creatividad</p>
+<p><a href="https://docs.google.com/document/d/1tRbQcLhEsCzB7i7AbQMed3wpG5cd_SjCp6gktPO5K3c/edit?usp=sharing" title="">https://docs.google.com/document/d/1tRbQcLhEsCzB7i7AbQMed3wpG5cd_SjCp6gktPO5K3c/edit?usp=sharing</a><img src="{{context_path}}/content/resources/Ficha de trabajo evaluación docente ilustrativo blanco y negro .png" width="619" height="438" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779960182719-aiywjga5c","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿Cómo vamos a ser evaluados?<br />La evaluación del proyecto se realizará mediante diferentes instrumentos:</p>\n<p>Rúbrica<br />Permitirá valorar:</p>\n<p>Comprensión del contenido histórico<br />Creatividad<br />Organización del trabajo<br />Uso de herramientas digitales<br />Diana de autoevaluación<br />Ayudará al alumnado a reflexionar sobre:</p>\n<p>Participación<br />Trabajo en grupo<br />Esfuerzo<br />Comprensión del tema<br />Uso de herramientas digitales<br />Creatividad</p>\n<p><a href=\"https://docs.google.com/document/d/1tRbQcLhEsCzB7i7AbQMed3wpG5cd_SjCp6gktPO5K3c/edit?usp=sharing\" title=\"\">https://docs.google.com/document/d/1tRbQcLhEsCzB7i7AbQMed3wpG5cd_SjCp6gktPO5K3c/edit?usp=sharing</a><img src=\"{{context_path}}/content/resources/Ficha de trabajo evaluación docente ilustrativo blanco y negro .png\" width=\"619\" height=\"438\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779961303739-fqs5k3quo</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>9. GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>9. GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779961303739-fqs5k3quo</odePageId>
+      <odeBlockId>block-1779961317114-3gpyiltdk</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779961303739-fqs5k3quo</odePageId>
+          <odeBlockId>block-1779961317114-3gpyiltdk</odeBlockId>
+          <odeIdeviceId>idevice-1779961317110-q19ygg8vh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Guía didáctica del proyecto<br />Este proyecto está diseñado para el alumnado de 6º de Educación Primaria dentro del área de Conocimiento del Medio Natural, Social y Cultural.</p>
+<p>Objetivos<br />Comprender la Guerra Civil Española desde una perspectiva humana.<br />Buscar y seleccionar información fiable.<br />Desarrollar la empatía y el pensamiento crítico.<br />Utilizar herramientas digitales de forma segura y responsable.<br />Metodología<br />Se utilizará una metodología activa basada en:</p>
+<p>Aprendizaje cooperativo<br title="" />Investigación guiada<br />Uso de recursos digitales<br />Creación de contenidos<br />Criterios de evaluación<a href="https://docs.google.com/document/d/1AMdTpB4I3XRSzfEW5IdLLZDYIqtD9QzyeihnuYJ7Aok/edit?usp=drive_link">https://docs.google.com/document/d/1AMdTpB4I3XRSzfEW5IdLLZDYIqtD9QzyeihnuYJ7Aok/edit?usp=drive_link</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779961317110-q19ygg8vh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Guía didáctica del proyecto<br />Este proyecto está diseñado para el alumnado de 6º de Educación Primaria dentro del área de Conocimiento del Medio Natural, Social y Cultural.</p>\n<p>Objetivos<br />Comprender la Guerra Civil Española desde una perspectiva humana.<br />Buscar y seleccionar información fiable.<br />Desarrollar la empatía y el pensamiento crítico.<br />Utilizar herramientas digitales de forma segura y responsable.<br />Metodología<br />Se utilizará una metodología activa basada en:</p>\n<p>Aprendizaje cooperativo<br title=\"\" />Investigación guiada<br />Uso de recursos digitales<br />Creación de contenidos<br />Criterios de evaluación<a href=\"https://docs.google.com/document/d/1AMdTpB4I3XRSzfEW5IdLLZDYIqtD9QzyeihnuYJ7Aok/edit?usp=drive_link\">https://docs.google.com/document/d/1AMdTpB4I3XRSzfEW5IdLLZDYIqtD9QzyeihnuYJ7Aok/edit?usp=drive_link</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1779965024919-spaa3yxay</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>10. CRÉDITOS</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>10. CRÉDITOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1779965024919-spaa3yxay</odePageId>
+      <odeBlockId>block-1779965027029-iw28ii6mu</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName>roadmap</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1779965024919-spaa3yxay</odePageId>
+          <odeBlockId>block-1779965027029-iw28ii6mu</odeBlockId>
+          <odeIdeviceId>idevice-1779965027027-x3axrock3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Créditos<br />Autor/a: Lorena</p>
+<p>Proyecto educativo elaborado para la formación en Competencia Digital Docente.</p>
+<p>Licencia<br />Uso educativo sin fines comerciales.</p>
+<p>Recursos utilizados<br />Imágenes y vídeos con fines educativos<br />Herramientas digitales: Canva, Genially, Padlet y Symbaloo</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779965027027-x3axrock3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Créditos<br />Autor/a: Lorena</p>\n<p>Proyecto educativo elaborado para la formación en Competencia Digital Docente.</p>\n<p>Licencia<br />Uso educativo sin fines comerciales.</p>\n<p>Recursos utilizados<br />Imágenes y vídeos con fines educativos<br />Herramientas digitales: Canva, Genially, Padlet y Symbaloo</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
